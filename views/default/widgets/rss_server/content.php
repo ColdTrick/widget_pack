@@ -2,7 +2,7 @@
 
 use ColdTrick\WidgetPack\RssReader;
 
-/* @var $widget ElggWidget */
+/** @var ElggWidget $widget */
 $widget = elgg_extract('entity', $vars);
 
 $cache_location = elgg_get_cache_path() . 'simplepie';

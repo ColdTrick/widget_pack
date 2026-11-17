@@ -2,7 +2,7 @@
 
 use ColdTrick\WidgetPack\ContentByTag;
 
-/* @var $widget ElggWidget */
+/** @var ElggWidget $widget */
 $widget = elgg_extract('entity', $vars);
 
 $content_type = $widget->content_type;

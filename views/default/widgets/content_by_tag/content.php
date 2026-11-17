@@ -5,7 +5,7 @@ use Elgg\Database\Clauses\JoinClause;
 use Elgg\Database\Clauses\MetadataWhereClause;
 use Elgg\Database\QueryBuilder;
 
-/* @var $widget ElggWidget */
+/** @var ElggWidget $widget */
 $widget = elgg_extract('entity', $vars);
 
 $count = (int) $widget->content_count;

@@ -3,7 +3,7 @@
  * quickly start a discussion
  */
 
-/* @var $widget ElggWidget */
+/** @var ElggWidget $widget */
 $widget = elgg_extract('entity', $vars);
 $embed = (bool) elgg_extract('embed', $vars, false);
 
@@ -21,7 +21,7 @@ if (empty($user)) {
 }
 
 // check if member of a group
-/* @var $group_membership \ElggBatch */
+/** @var \ElggBatch $group_membership */
 $group_membership = $user->getGroups([
 	'limit' => false,
 	'batch' => true,
@@ -51,7 +51,7 @@ if ($owner instanceof \ElggGroup && $owner->isToolEnabled('forum')) {
 $group_selection_options = [];
 $group_access_options = [];
 
-/* @var $group ElggGroup */
+/** @var ElggGroup $group */
 foreach ($group_membership as $group) {
 	// does the group have discussions disabled
 	if (!$group->isToolEnabled('forum')) {

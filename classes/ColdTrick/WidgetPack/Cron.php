@@ -52,7 +52,7 @@ class Cron {
 				],
 			]);
 			
-			/* @var $widget \ElggWidget */
+			/** @var \ElggWidget $widget */
 			foreach ($widgets as $widget) {
 				$timeout = (int) $widget->rss_cachetimeout;
 				if ($timeout < 1) {
