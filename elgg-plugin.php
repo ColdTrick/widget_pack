@@ -2,7 +2,7 @@
 
 return [
 	'plugin' => [
-		'version' => '9.2',
+		'version' => '9.2.1',
 		'dependencies' => [
 			'widget_manager' => [],
 		],
